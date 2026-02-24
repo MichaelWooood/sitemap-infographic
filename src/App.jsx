@@ -25,7 +25,6 @@ const App = () => {
       title: 'Global Entry',
       icon: <Layout className="w-6 h-6" />,
       description: 'The brand doormat and primary navigation hub.',
-      count: '1 Page',
       details: 'Hero banners, video backgrounds, and high-level divisional routing.',
       contentSections: ['Full-width Video Hero', 'Divisional CTA Blocks', 'Featured Collections Carousel', 'Instagram Integration Feed'],
       fullList: [
@@ -37,7 +36,6 @@ const App = () => {
       title: 'Catalog Grid',
       icon: <Grid className="w-6 h-6" />,
       description: 'Category-level discovery for gear collections.',
-      count: '~12 Pages',
       details: 'Product filtering, sorting, and standardized thumbnail grids.',
       contentSections: ['Collection Header w/ Description', 'Filter Sidebar (Availability, Price)', 'Product Grid (4-column)', 'Pagination Controls'],
       fullList: [
@@ -56,7 +54,6 @@ const App = () => {
       title: 'Sales Engine',
       icon: <ShoppingBag className="w-6 h-6" />,
       description: 'Standard conversion-focused product listings.',
-      count: '~50 Pages',
       details: 'Image galleries, SKU selectors, and technical specs.',
       contentSections: ['Product Image Gallery', 'Variant Selectors (Size/Type)', 'Price Display & Add to Cart', 'Accordions for Technical Specs', 'Related Products Recommendation'],
       fullList: [
@@ -88,7 +85,6 @@ const App = () => {
       title: 'Flagship Showcase',
       icon: <Star className="w-6 h-6" />,
       description: 'Rich media landing pages for core hardware.',
-      count: '4 Pages',
       details: 'Long-form scrolling, embedded video, and professional testimonials.',
       contentSections: ['Cinematic Video Backgrounds', 'Storytelling Image Blocks', 'Feature-by-Feature Highlights', 'Industry Pro Testimonials', 'Interactive Product Specs'],
       fullList: [
@@ -103,7 +99,6 @@ const App = () => {
       title: 'Sectional Directory',
       icon: <Layers className="w-6 h-6" />,
       description: 'Capabilities overview for non-retail services.',
-      count: '3 Pages',
       details: 'Large CTA blocks and routing to service sub-pages.',
       contentSections: ['Full-width Service Banners', 'Portfolio Highlight Blocks', 'Inquiry Call-to-Action', 'Process Explainers'],
       fullList: [
@@ -117,7 +112,6 @@ const App = () => {
       title: 'Narrative Static',
       icon: <FileText className="w-6 h-6" />,
       description: 'Operational, legal, and company information.',
-      count: '~8 Pages',
       details: 'Clean, text-heavy layouts optimized for readability.',
       contentSections: ['Rich Text Editor Content', 'Contact Form Integration', 'Policy Accordions', 'Legal Footnotes'],
       fullList: [
@@ -135,7 +129,6 @@ const App = () => {
       title: 'Social Proof List',
       icon: <Award className="w-6 h-6" />,
       description: 'The professional portfolio and industry history.',
-      count: '1 Page',
       details: 'Massive tabular/list data showcasing cinematic authority.',
       contentSections: ['Filterable Project List', 'Yearly Archive Categorization', 'Award Badges Section', 'Studio Credential Badges'],
       fullList: [
@@ -147,7 +140,6 @@ const App = () => {
       title: 'Functional Utility',
       icon: <Settings className="w-6 h-6" />,
       description: 'Session-based system and transactional pages.',
-      count: '~7 Pages',
       details: 'Standardized Shopify system templates.',
       contentSections: ['Cart Line Items', 'Checkout Stepper', 'Address Management Forms', 'Login/Registration Inputs', 'Order History Tables'],
       fullList: [
@@ -197,7 +189,7 @@ const App = () => {
                   {item.icon}
                 </div>
                 <span className="text-xs font-medium text-[#F15A38] tracking-widest">
-                  {item.count.replace('~', '')}
+                  {item.fullList.length} {item.fullList.length === 1 ? 'Page' : 'Pages'}
                 </span>
               </div>
               <h3 className="text-xl font-medium text-white mb-2">{item.title}</h3>
